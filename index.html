@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <!-- <link rel="icon" type="image/svg+xml" href="/" /> -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="Jatin Jangel — DevOps & Cloud Engineer skilled in AWS, Kubernetes, Terraform and CI/CD." />
+  <meta name="theme-color" content="#0a0e17" />
+  <title>Jatin Jangel — DevOps Engineer</title>
+  <script type="module" crossorigin src="/assets/index-BevrRUTx.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-BJawqST2.css">
+  <script>
+    /* Touch swipe for the project carousel (uses the existing arrow buttons) */
+    (function () {
+      var sx = 0, sy = 0, box = null;
+      document.addEventListener("touchstart", function (e) {
+        box = e.target.closest ? e.target.closest(".carousel-track-container") : null;
+        if (!box) return;
+        sx = e.touches[0].clientX; sy = e.touches[0].clientY;
+      }, { passive: true });
+      document.addEventListener("touchend", function (e) {
+        if (!box) return;
+        var t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy;
+        var wrap = box.closest(".carousel-wrapper"); box = null;
+        if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+          var btn = wrap && wrap.querySelector(dx < 0 ? ".carousel-arrow-right" : ".carousel-arrow-left");
+          if (btn) btn.click();
+        }
+      }, { passive: true });
+    })();
+  </script>
+</head>
+
+<body>
+  <div id="root"></div>
+</body>
+
+</html>
